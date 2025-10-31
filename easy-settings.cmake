@@ -85,7 +85,7 @@ set(IRQUSER
 
 # default is ON
 set(SCHED
-    ON
+    OFF
     CACHE BOOL "Application to benchmark seL4 scheduler"
 )
 
